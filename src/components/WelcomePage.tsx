@@ -1,6 +1,5 @@
 type WelcomePageProps = {
-    onStart: (
-    ) => void;
+    onStart: () => void;
 };
 
 export function WelcomePage({onStart} : WelcomePageProps)
