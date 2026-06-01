@@ -2,6 +2,7 @@ import type {Question} from "../models/Question.ts";
 import {useState} from "react";
 import {QuestionCard} from "./QuestionCard.tsx";
 import type {Answer} from "../models/Answer.ts";
+import {Button, Container, Group, Stack, Text} from "@mantine/core";
 
 type QuestionHostProps = {
     questions: Question[],
@@ -38,25 +39,33 @@ export function QuestionHost({questions, onSelectAnswer, selectedAnswers, endQui
     }
 
     return (
-        <div className="container">
-            <div className="row">
-                <QuestionCard question={currentQuestion} onSelectAnswer={onSelectAnswer}
-                              selectedAnswer={selectedAnswers.get(currentQuestion.id)}/>
-            </div>
+        <Container>
+            <Stack>
+                <QuestionCard
+                    question={currentQuestion}
+                    onSelectAnswer={onSelectAnswer}
+                    selectedAnswer={selectedAnswers.get(currentQuestion.id)}
+                />
 
-            <div className="row">
-                <div className="col">
-                    <button className="btn btn-secondary" onClick={() => previousQuestion()}>Back</button>
-                </div>
+                <Group justify="space-between">
+                    <Button
+                        variant="default"
+                        onClick={previousQuestion}
+                        disabled={currentIndex === 0}
+                    >
+                        Back
+                    </Button>
 
-                <div className="col d-flex justify-content-end">
-                    <button
-                        className={selectedAnswers.get(currentQuestion.id) === undefined ? "btn btn-primary disabled" : "btn btn-primary"}
-                        onClick={() => nextQuestion()}>{isLastQuestion ? "Submit" : "Next"}
-                    </button>
-                </div>
-            </div>
+                    <Text>{currentIndex + 1}/{questions.length}</Text>
 
-        </div>
+                    <Button
+                        disabled={selectedAnswers.get(currentQuestion.id) === undefined}
+                        onClick={nextQuestion}
+                    >
+                        {isLastQuestion ? "Submit" : "Next"}
+                    </Button>
+                </Group>
+            </Stack>
+        </Container>
     )
 }

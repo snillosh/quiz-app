@@ -1,5 +1,6 @@
 
 import type {Answer} from "../models/Answer.ts";
+import {Button, Card, Center, Stack, Title, Text} from "@mantine/core";
 
 type ResultsPageProps = {
     selectedAnswers: Map<number, Answer>;
@@ -15,12 +16,22 @@ export function ResultsPage({selectedAnswers, onRetry} : ResultsPageProps)
     const numOfQuestions = answers.length
 
     return (
-        <div className="container">
-            <h1>Results</h1>
+        <Center>
+            <Card shadow="sm" padding="xl" radius="md">
+                <Stack align="center">
+                    <Title order={1}>
+                        Results
+                    </Title>
 
-            <p>{`You had ${correctAnswers}/${numOfQuestions}`}</p>
+                    <Text size="lg">
+                        You had {correctAnswers}/{numOfQuestions}
+                    </Text>
 
-            <button className="btn btn-primary" onClick={onRetry}>Retry</button>
-        </div>
+                    <Button onClick={onRetry}>
+                        Retry
+                    </Button>
+                </Stack>
+            </Card>
+        </Center>
     )
 }

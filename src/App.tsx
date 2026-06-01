@@ -6,6 +6,7 @@ import type {Answer} from "./models/Answer.ts";
 import {WelcomePage} from "./components/WelcomePage.tsx";
 import {ResultsPage} from "./components/ResultsPage.tsx";
 import {getQuestions} from "./Questions.ts";
+import { Container } from "@mantine/core";
 
 function App() {
     const [questions] = useState<Question[]>(getQuestions());
@@ -39,20 +40,35 @@ function App() {
         setSelectedAnswers(new Map<number, Answer>());
     }
 
-    if (appIndex === 0)
-    {
-        return <WelcomePage onStart={OnQuizStart}/>
+    if (appIndex === 0) {
+        return (
+            <Container mt="lg">
+                <WelcomePage onStart={OnQuizStart} />
+            </Container>
+        );
     }
-    else if (appIndex === 1)
-    {
-        return (<div className="container mt-4">
-            <QuestionHost questions={questions} onSelectAnswer={OnSelectAnswer} selectedAnswers={selectedAnswers} endQuiz={OnQuizEnd}/>
-        </div>)
+
+    if (appIndex === 1) {
+        return (
+            <Container mt="lg">
+                <QuestionHost
+                    questions={questions}
+                    onSelectAnswer={OnSelectAnswer}
+                    selectedAnswers={selectedAnswers}
+                    endQuiz={OnQuizEnd}
+                />
+            </Container>
+        );
     }
-    else
-    {
-        return <ResultsPage selectedAnswers={selectedAnswers} onRetry={restartQuiz}/>
-    }
+
+    return (
+        <Container mt="lg">
+            <ResultsPage
+                selectedAnswers={selectedAnswers}
+                onRetry={restartQuiz}
+            />
+        </Container>
+    );
 }
 
 export default App

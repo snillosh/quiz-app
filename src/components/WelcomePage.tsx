@@ -1,3 +1,5 @@
+import {Button, Card, Center, Stack, Title, Text} from "@mantine/core";
+
 type WelcomePageProps = {
     onStart: () => void;
 };
@@ -5,17 +7,38 @@ type WelcomePageProps = {
 export function WelcomePage({onStart} : WelcomePageProps)
 {
     return (
-        <div className="container">
-            <h1 className="display-1">Welcome</h1>
-            <small className="text-muted">Test your knowledge of politics!</small>
+        <Center>
+            <Card shadow="sm" padding="xl" radius="md" maw={700}>
+                <Stack gap="lg">
+                    <div>
+                        <Title order={1}>
+                            Welcome
+                        </Title>
 
+                        <Text c="dimmed">
+                            Test your knowledge of politics!
+                        </Text>
+                    </div>
 
-            <div className="container mt-4">
-                <h2>How it works</h2>
-                <p>This quiz contains a series of questions with multiple choices. The questions are all designed to test your knowledge on politics, economics and philosophy. Just click start when you are ready to start.</p>
-            </div>
+                    <div>
+                        <Title order={3}>
+                            How it works
+                        </Title>
 
-            <button className="btn btn-primary" onClick={() => onStart()}>Start</button>
-        </div>
+                        <Text>
+                            This quiz contains a series of questions with
+                            multiple choices. The questions are all designed
+                            to test your knowledge of politics, economics,
+                            and philosophy. Just click Start when you are
+                            ready to begin.
+                        </Text>
+                    </div>
+
+                    <Button onClick={onStart}>
+                        Start
+                    </Button>
+                </Stack>
+            </Card>
+        </Center>
     )
 }
