@@ -9,18 +9,25 @@ type QuestionHostProps = {
         questionId: number,
         answer: Answer
     ) => void;
-    selectedAnswers: Map<number, Answer>
+    selectedAnswers: Map<number, Answer>;
+    endQuiz: () => void;
 };
 
-export function QuestionHost({questions, onSelectAnswer, selectedAnswers}: QuestionHostProps) {
+export function QuestionHost({questions, onSelectAnswer, selectedAnswers, endQuiz}: QuestionHostProps) {
     const [currentIndex, setCurrentIndex] = useState<number>(0);
 
     const currentQuestion = questions[currentIndex];
+
+    const isLastQuestion = currentIndex === questions.length - 1;
 
     function nextQuestion() {
 
         if (currentIndex < questions.length - 1) {
             setCurrentIndex(currentIndex + 1);
+        }
+        else
+        {
+            endQuiz();
         }
     }
 
@@ -45,7 +52,7 @@ export function QuestionHost({questions, onSelectAnswer, selectedAnswers}: Quest
                 <div className="col d-flex justify-content-end">
                     <button
                         className={selectedAnswers.get(currentQuestion.id) === undefined ? "btn btn-primary disabled" : "btn btn-primary"}
-                        onClick={() => nextQuestion()}>Next
+                        onClick={() => nextQuestion()}>{isLastQuestion ? "Submit" : "Next"}
                     </button>
                 </div>
             </div>
