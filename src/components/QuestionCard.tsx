@@ -31,6 +31,17 @@ export function QuestionCard({question, onSelectAnswer, selectedAnswer}: Questio
                             key={a.id}
                             variant={a.id === selectedAnswer?.id ? "filled" : "outline"}
                             onClick={() => handleAnswerClick(a)}
+                            styles={{
+                                root: {
+                                    minHeight: "70px",
+                                    height: "auto",
+                                    padding: "8px",
+                                },
+                                label: {
+                                    whiteSpace: "normal",
+                                    textAlign: "center",
+                                },
+                            }}
                         >
                             {a.title}
                         </Button>

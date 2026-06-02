@@ -545,6 +545,306 @@ function getQuestions(): Question[] {
             id: 99,
             question: "What is political accountability?",
             answer: [{id: 0, title: "The idea that politicians and public bodies should answer for their decisions and actions", isCorrect: true}, {id: 1, title: "The right of ministers never to explain decisions", isCorrect: false}, {id: 2, title: "A system where voters cannot remove politicians", isCorrect: false}, {id: 3, title: "A rule that only courts can pass laws", isCorrect: false}]
+        },
+        {
+            id: 100,
+            question: "Why might a government choose to increase interest rates?",
+            answer: [
+                {id: 0, title: "To help reduce inflation", isCorrect: true},
+                {id: 1, title: "To increase voter turnout", isCorrect: false},
+                {id: 2, title: "To reduce the number of MPs", isCorrect: false},
+                {id: 3, title: "To increase public spending automatically", isCorrect: false}
+            ]
+        },
+        {
+            id: 101,
+            question: "What is the main purpose of an independent judiciary?",
+            answer: [
+                {id: 0, title: "To apply the law without political interference", isCorrect: true},
+                {id: 1, title: "To create new taxes", isCorrect: false},
+                {id: 2, title: "To write party manifestos", isCorrect: false},
+                {id: 3, title: "To approve government budgets", isCorrect: false}
+            ]
+        },
+        {
+            id: 102,
+            question: "Which of the following is most likely to increase government borrowing?",
+            answer: [
+                {id: 0, title: "Government spending more than it receives in revenue", isCorrect: true},
+                {id: 1, title: "A fall in inflation", isCorrect: false},
+                {id: 2, title: "A rise in voter turnout", isCorrect: false},
+                {id: 3, title: "A constituency boundary review", isCorrect: false}
+            ]
+        },
+        {
+            id: 103,
+            question: "What is one criticism often made of the First Past the Post voting system?",
+            answer: [
+                {id: 0, title: "A party can win many seats without winning most votes nationally", isCorrect: true},
+                {id: 1, title: "It allows voters to rank candidates", isCorrect: false},
+                {id: 2, title: "It guarantees coalition governments", isCorrect: false},
+                {id: 3, title: "It prevents independent candidates standing", isCorrect: false}
+            ]
+        },
+        {
+            id: 104,
+            question: "Why are select committees important?",
+            answer: [
+                {id: 0, title: "They help hold government departments accountable", isCorrect: true},
+                {id: 1, title: "They elect the Prime Minister", isCorrect: false},
+                {id: 2, title: "They approve all court decisions", isCorrect: false},
+                {id: 3, title: "They appoint local councillors", isCorrect: false}
+            ]
+        },
+        {
+            id: 105,
+            question: "What is the main economic purpose of competition law?",
+            answer: [
+                {id: 0, title: "To prevent businesses abusing excessive market power", isCorrect: true},
+                {id: 1, title: "To increase income tax receipts", isCorrect: false},
+                {id: 2, title: "To reduce voter turnout", isCorrect: false},
+                {id: 3, title: "To determine interest rates", isCorrect: false}
+            ]
+        },
+        {
+            id: 106,
+            question: "Why is freedom of the press considered important in a democracy?",
+            answer: [
+                {id: 0, title: "It helps scrutinise those in power and inform the public", isCorrect: true},
+                {id: 1, title: "It allows newspapers to ignore the law", isCorrect: false},
+                {id: 2, title: "It allows journalists to vote twice", isCorrect: false},
+                {id: 3, title: "It replaces the need for Parliament", isCorrect: false}
+            ]
+        },
+        {
+            id: 107,
+            question: "What is the main purpose of a written party manifesto?",
+            answer: [
+                {id: 0, title: "To tell voters what policies a party intends to pursue", isCorrect: true},
+                {id: 1, title: "To set interest rates", isCorrect: false},
+                {id: 2, title: "To appoint Cabinet ministers", isCorrect: false},
+                {id: 3, title: "To determine court rulings", isCorrect: false}
+            ]
+        },
+        {
+            id: 108,
+            question: "Which statement best describes the rule of law?",
+            answer: [
+                {id: 0, title: "Everyone is subject to the law, including government", isCorrect: true},
+                {id: 1, title: "Government ministers cannot be prosecuted", isCorrect: false},
+                {id: 2, title: "Only Parliament must obey the law", isCorrect: false},
+                {id: 3, title: "Courts can ignore legislation", isCorrect: false}
+            ]
+        },
+        {
+            id: 109,
+            question: "Why might a country choose to devolve powers to regional governments?",
+            answer: [
+                {id: 0, title: "To allow decisions to be made closer to the people affected", isCorrect: true},
+                {id: 1, title: "To abolish national government", isCorrect: false},
+                {id: 2, title: "To remove all taxation powers", isCorrect: false},
+                {id: 3, title: "To prevent local elections taking place", isCorrect: false}
+            ]
+        },
+        {
+            id: 110,
+            question: "What is the main purpose of an opposition party in Parliament?",
+            answer: [
+                {id: 0, title: "To scrutinise the government and offer alternative policies", isCorrect: true},
+                {id: 1, title: "To assist the government in passing all legislation", isCorrect: false},
+                {id: 2, title: "To appoint judges and civil servants", isCorrect: false},
+                {id: 3, title: "To manage local councils", isCorrect: false}
+            ]
+        },
+        {
+            id: 111,
+            question: "Why might a government run a budget deficit during a recession?",
+            answer: [
+                {id: 0, title: "To support economic activity through higher spending or lower taxes", isCorrect: true},
+                {id: 1, title: "To increase inflation as much as possible", isCorrect: false},
+                {id: 2, title: "To reduce the national debt immediately", isCorrect: false},
+                {id: 3, title: "To strengthen the House of Lords", isCorrect: false}
+            ]
+        },
+        {
+            id: 112,
+            question: "Which of the following is most likely to be a sign of a healthy democracy?",
+            answer: [
+                {id: 0, title: "Free elections and peaceful transfers of power", isCorrect: true},
+                {id: 1, title: "Only one political party being allowed to stand", isCorrect: false},
+                {id: 2, title: "Government control of all newspapers", isCorrect: false},
+                {id: 3, title: "Judges being dismissed for unpopular rulings", isCorrect: false}
+            ]
+        },
+        {
+            id: 113,
+            question: "Why do central banks often seek to keep inflation relatively low and stable?",
+            answer: [
+                {id: 0, title: "To help households and businesses plan for the future", isCorrect: true},
+                {id: 1, title: "To increase unemployment", isCorrect: false},
+                {id: 2, title: "To reduce voter turnout", isCorrect: false},
+                {id: 3, title: "To abolish taxation", isCorrect: false}
+            ]
+        },
+        {
+            id: 114,
+            question: "What is the main advantage of devolution often claimed by its supporters?",
+            answer: [
+                {id: 0, title: "Policies can be tailored to local needs and priorities", isCorrect: true},
+                {id: 1, title: "It eliminates the need for national government", isCorrect: false},
+                {id: 2, title: "It guarantees lower taxes everywhere", isCorrect: false},
+                {id: 3, title: "It removes all political disagreements", isCorrect: false}
+            ]
+        },
+        {
+            id: 115,
+            question: "What is the purpose of checks and balances in a political system?",
+            answer: [
+                {id: 0, title: "To prevent excessive concentration of power", isCorrect: true},
+                {id: 1, title: "To ensure governments never change", isCorrect: false},
+                {id: 2, title: "To increase the size of Parliament", isCorrect: false},
+                {id: 3, title: "To prevent elections from taking place", isCorrect: false}
+            ]
+        },
+        {
+            id: 116,
+            question: "Which statement best describes economic growth?",
+            answer: [
+                {id: 0, title: "An increase in the value of goods and services produced over time", isCorrect: true},
+                {id: 1, title: "An increase in government borrowing only", isCorrect: false},
+                {id: 2, title: "A rise in inflation alone", isCorrect: false},
+                {id: 3, title: "An increase in the number of MPs", isCorrect: false}
+            ]
+        },
+        {
+            id: 117,
+            question: "Why are independent statistics important in public debate?",
+            answer: [
+                {id: 0, title: "They provide evidence that can be scrutinised by everyone", isCorrect: true},
+                {id: 1, title: "They guarantee political agreement", isCorrect: false},
+                {id: 2, title: "They replace the need for elections", isCorrect: false},
+                {id: 3, title: "They are legally binding on voters", isCorrect: false}
+            ]
+        },
+        {
+            id: 118,
+            question: "What is the main purpose of a constitution, whether written or unwritten?",
+            answer: [
+                {id: 0, title: "To define how political power is organised and limited", isCorrect: true},
+                {id: 1, title: "To decide election results", isCorrect: false},
+                {id: 2, title: "To set annual tax rates", isCorrect: false},
+                {id: 3, title: "To determine court verdicts", isCorrect: false}
+            ]
+        },
+        {
+            id: 119,
+            question: "Why is political accountability important in a democracy?",
+            answer: [
+                {id: 0, title: "It allows voters and institutions to judge those exercising power", isCorrect: true},
+                {id: 1, title: "It prevents governments from making decisions", isCorrect: false},
+                {id: 2, title: "It guarantees every policy will succeed", isCorrect: false},
+                {id: 3, title: "It removes the need for opposition parties", isCorrect: false}
+            ]
+        },
+        {
+            id: 120,
+            question: "Why might economists be concerned about persistently high inflation?",
+            answer: [
+                {id: 0, title: "It can reduce the purchasing power of people's incomes and savings", isCorrect: true},
+                {id: 1, title: "It guarantees economic growth", isCorrect: false},
+                {id: 2, title: "It automatically eliminates government debt", isCorrect: false},
+                {id: 3, title: "It prevents businesses from making profits", isCorrect: false}
+            ]
+        },
+        {
+            id: 121,
+            question: "What is one advantage often claimed for proportional representation voting systems?",
+            answer: [
+                {id: 0, title: "Seats more closely reflect the share of votes cast", isCorrect: true},
+                {id: 1, title: "They always produce single-party governments", isCorrect: false},
+                {id: 2, title: "They eliminate political disagreement", isCorrect: false},
+                {id: 3, title: "They guarantee higher voter turnout", isCorrect: false}
+            ]
+        },
+        {
+            id: 122,
+            question: "Why is it important for government spending decisions to be publicly scrutinised?",
+            answer: [
+                {id: 0, title: "To help ensure public money is used effectively and transparently", isCorrect: true},
+                {id: 1, title: "To allow judges to set tax rates", isCorrect: false},
+                {id: 2, title: "To determine election results", isCorrect: false},
+                {id: 3, title: "To prevent all government borrowing", isCorrect: false}
+            ]
+        },
+        {
+            id: 123,
+            question: "What is the primary purpose of the civil service?",
+            answer: [
+                {id: 0, title: "To provide politically impartial administration and policy support", isCorrect: true},
+                {id: 1, title: "To campaign for governing parties", isCorrect: false},
+                {id: 2, title: "To oversee elections", isCorrect: false},
+                {id: 3, title: "To pass legislation", isCorrect: false}
+            ]
+        },
+        {
+            id: 124,
+            question: "Why might a government choose to increase taxes?",
+            answer: [
+                {id: 0, title: "To raise revenue for spending or reduce borrowing", isCorrect: true},
+                {id: 1, title: "To increase the number of MPs", isCorrect: false},
+                {id: 2, title: "To reduce voter registration", isCorrect: false},
+                {id: 3, title: "To abolish inflation", isCorrect: false}
+            ]
+        },
+        {
+            id: 125,
+            question: "What is one reason why a free press is valuable in a democracy?",
+            answer: [
+                {id: 0, title: "It can investigate and expose wrongdoing by those in power", isCorrect: true},
+                {id: 1, title: "It allows journalists to create laws", isCorrect: false},
+                {id: 2, title: "It guarantees all published information is accurate", isCorrect: false},
+                {id: 3, title: "It replaces the role of Parliament", isCorrect: false}
+            ]
+        },
+        {
+            id: 126,
+            question: "What is the purpose of an independent central bank?",
+            answer: [
+                {id: 0, title: "To make monetary policy decisions without direct political control", isCorrect: true},
+                {id: 1, title: "To write government budgets", isCorrect: false},
+                {id: 2, title: "To oversee general elections", isCorrect: false},
+                {id: 3, title: "To appoint Cabinet ministers", isCorrect: false}
+            ]
+        },
+        {
+            id: 127,
+            question: "Why might governments publish impact assessments for major policies?",
+            answer: [
+                {id: 0, title: "To estimate the likely effects and trade-offs of a proposal", isCorrect: true},
+                {id: 1, title: "To guarantee the policy will succeed", isCorrect: false},
+                {id: 2, title: "To avoid parliamentary scrutiny", isCorrect: false},
+                {id: 3, title: "To replace public consultation", isCorrect: false}
+            ]
+        },
+        {
+            id: 128,
+            question: "What is a common purpose of parliamentary committees taking evidence from experts?",
+            answer: [
+                {id: 0, title: "To improve scrutiny and inform decision-making", isCorrect: true},
+                {id: 1, title: "To appoint judges", isCorrect: false},
+                {id: 2, title: "To determine election boundaries", isCorrect: false},
+                {id: 3, title: "To manage local councils", isCorrect: false}
+            ]
+        },
+        {
+            id: 129,
+            question: "Why is it important for voters to compare information from multiple sources?",
+            answer: [
+                {id: 0, title: "Different sources may contain biases, omissions, or errors", isCorrect: true},
+                {id: 1, title: "It guarantees everyone reaches the same conclusion", isCorrect: false},
+                {id: 2, title: "It removes the need for elections", isCorrect: false},
+                {id: 3, title: "It prevents politicians from campaigning", isCorrect: false}
+            ]
         }
     ];
 }

@@ -12,11 +12,11 @@ export function WelcomePage({onStart} : WelcomePageProps)
                 <Stack gap="lg">
                     <div>
                         <Title order={1}>
-                            Welcome
+                            Welcome to the UK politics quiz!
                         </Title>
 
                         <Text c="dimmed">
-                            Test your knowledge of politics!
+                            Test your knowledge of UK politics!
                         </Text>
                     </div>
 
@@ -25,12 +25,16 @@ export function WelcomePage({onStart} : WelcomePageProps)
                             How it works
                         </Title>
 
+                        <Text mb="md">
+                            This quiz contains a range of multiple choice questions designed to assess your understanding of UK politics, economics, government, and public policy. Rather than testing obscure facts, the questions focus on the institutions, ideas, and issues that shape political life in the United Kingdom.
+                        </Text>
+
+                        <Text mb="md">
+                            This quiz will challenge your knowledge and help identify areas where you may wish to learn more.
+                        </Text>
+
                         <Text>
-                            This quiz contains a series of questions with
-                            multiple choices. The questions are all designed
-                            to test your knowledge of politics, economics,
-                            and philosophy. Just click Start when you are
-                            ready to begin.
+                            When you're ready, click start to begin.
                         </Text>
                     </div>
 
