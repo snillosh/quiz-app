@@ -37,7 +37,7 @@ export function ResultsPage({selectedAnswers, onRetry, questions} : ResultsPageP
                     {questions.map(q =>
                         <Card bg="dark.5" padding="lg">
                             <Text>
-                                {q.id + 1}. {q.question} {selectedAnswers.get(q.id)?.isCorrect ? "✅" : "❌"}
+                                {q.question} {selectedAnswers.get(q.id)?.isCorrect ? "✅" : "❌"}
                             </Text>
 
                             <Space h="lg"/>

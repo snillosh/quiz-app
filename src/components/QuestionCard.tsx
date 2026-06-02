@@ -1,6 +1,6 @@
 import type {Question} from "../models/Question.ts";
 import type {Answer} from "../models/Answer.ts";
-import { Button, Card, Stack, Title } from "@mantine/core";
+import {Button, Card, Space, Stack, Title} from "@mantine/core";
 
 type QuestionCardProps = {
     question: Question;
@@ -22,6 +22,8 @@ export function QuestionCard({question, onSelectAnswer, selectedAnswer}: Questio
                 <Title order={5}>
                     {question.question}
                 </Title>
+
+                <Space h="md"/>
 
                 <Stack justify="center">
                     {question.answer.map(a => (

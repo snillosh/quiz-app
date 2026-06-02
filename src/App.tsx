@@ -5,11 +5,11 @@ import {QuestionHost} from "./components/QuestionHost.tsx";
 import type {Answer} from "./models/Answer.ts";
 import {WelcomePage} from "./components/WelcomePage.tsx";
 import {ResultsPage} from "./components/ResultsPage.tsx";
-import {getQuestions} from "./Questions.ts";
+import {selectedRandomQuestions} from "./Questions.ts";
 import { Container } from "@mantine/core";
 
 function App() {
-    const [questions] = useState<Question[]>(getQuestions());
+    const [questions] = useState<Question[]>(selectedRandomQuestions(10));
 
     const [selectedAnswers, setSelectedAnswers] = useState(new Map<number, Answer>());
 
