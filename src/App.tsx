@@ -9,7 +9,7 @@ import {selectedRandomQuestions} from "./Questions.ts";
 import { Container } from "@mantine/core";
 
 function App() {
-    const [questions] = useState<Question[]>(selectedRandomQuestions(10));
+    const [questions, setQuestions] = useState<Question[]>(selectedRandomQuestions(10));
 
     const [selectedAnswers, setSelectedAnswers] = useState(new Map<number, Answer>());
 
@@ -38,6 +38,7 @@ function App() {
     {
         setAppIndex(0);
         setSelectedAnswers(new Map<number, Answer>());
+        setQuestions(selectedRandomQuestions(10));
     }
 
     if (appIndex === 0) {
