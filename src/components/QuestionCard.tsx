@@ -1,6 +1,6 @@
 import type {Question} from "../models/Question.ts";
 import type {Answer} from "../models/Answer.ts";
-import { Button, Card, Group, Stack, Title } from "@mantine/core";
+import { Button, Card, Stack, Title } from "@mantine/core";
 
 type QuestionCardProps = {
     question: Question;
@@ -23,7 +23,7 @@ export function QuestionCard({question, onSelectAnswer, selectedAnswer}: Questio
                     {question.question}
                 </Title>
 
-                <Group justify="center">
+                <Stack justify="center">
                     {question.answer.map(a => (
                         <Button
                             key={a.id}
@@ -33,7 +33,7 @@ export function QuestionCard({question, onSelectAnswer, selectedAnswer}: Questio
                             {a.title}
                         </Button>
                     ))}
-                </Group>
+                </Stack>
             </Stack>
         </Card>
     )

@@ -66,6 +66,7 @@ function App() {
             <ResultsPage
                 selectedAnswers={selectedAnswers}
                 onRetry={restartQuiz}
+                questions={questions}
             />
         </Container>
     );

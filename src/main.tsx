@@ -7,7 +7,7 @@ import { MantineProvider } from "@mantine/core"
 
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
-        <MantineProvider defaultColorScheme="light" theme={{primaryColor: 'green'}}>
+        <MantineProvider defaultColorScheme="dark" theme={{primaryColor: 'blue'}}>
             <App/>
         </MantineProvider>
     </StrictMode>,
