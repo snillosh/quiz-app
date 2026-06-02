@@ -15,7 +15,9 @@ export function ResultsPage({selectedAnswers, onRetry, questions} : ResultsPageP
 
     const correctAnswers = answers.filter(a => a.isCorrect).length;
 
-    const numOfQuestions = answers.length
+    const numOfQuestions = answers.length;
+
+    const passMark = Math.floor(numOfQuestions * 0.8);
 
     return (
         <Center>
@@ -24,6 +26,10 @@ export function ResultsPage({selectedAnswers, onRetry, questions} : ResultsPageP
                 <Stack align="center" >
                     <Title order={1}>
                         Results
+                    </Title>
+
+                    <Title order={2}>
+                        {correctAnswers >= passMark ? "You've passed!" : "You have failed."}
                     </Title>
 
                     <Text size="lg">

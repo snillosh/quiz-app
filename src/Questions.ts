@@ -24,10 +24,24 @@ export function selectedRandomQuestions(count: number) : Question[]
             randomIndex = Math.floor(Math.random() * fullQuestions.length);
         } while (selectedQuestions.some(q => q.id === fullQuestions[randomIndex].id))
 
+        fullQuestions[randomIndex].answer = shuffle(fullQuestions[randomIndex].answer);
+
         selectedQuestions.push(fullQuestions[randomIndex]);
     }
 
     return selectedQuestions;
+}
+
+function shuffle<T>(items: T[]): T[] {
+    const result = [...items];
+
+    for (let i = result.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [result[i], result[j]] = [result[j], result[i]];
+    }
+
+    return result;
 }
 
 function getQuestions(): Question[] {
